@@ -1,10 +1,9 @@
 # 前置 Prerequisite
 * 任意可以向指定URL发送数据包的插件，比如[EXNOA-CarrotJuicer](https://github.com/CNA-Bld/EXNOA-CarrotJuicer)或修改版[umamusume-localify](https://github.com/EtherealAO/umamusume-localify)
-* (可选).NET 6.0 运行时
 * (可选，如果需要脱离DMM启动游戏)DMM Game Player β及HTTPS proxy，比如[Fiddler](https://www.telerik.com/fiddler/fiddler-classic)或[mitmproxy](https://mitmproxy.org/)
 
 # 安装 Installation
-* 在[Release](https://github.com/EtherealAO/UmamusumeResponseAnalyzer/releases)页面下载最新版本程序，如未安装.NET 6.0 运行时则下载UmamusumeResponseAnalyzer.exe，否则两者皆可
+* 在[Release](https://github.com/EtherealAO/UmamusumeResponseAnalyzer/releases)页面下载最新版本程序
 * 将程序放在任意位置，运行其中的UmamusumeResponseAnalyzer.exe
 * 使用↑↓切换选项，选中更新数据文件，并按下回车键确认。（**重要！**）
 * 返回主页面后选择启动！，程序显示已启动后即完成UmamusumeResponseAnalyzer的安装及启动
