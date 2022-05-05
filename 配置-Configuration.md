@@ -11,7 +11,7 @@ UmamusumeResponseAnalyzer目前内置了以下事件的解析：
 # 其他
 UmamusumeResponseAnalyzer目前内置了以下其他功能：
 ## DMM：启动umamusume而无需启动DMM Game Player
-1. 如需启用此功能，首先需要完成[前置](https://github.com/EtherealAO/UmamusumeResponseAnalyzer/wiki/%E5%AE%89%E8%A3%85-Installation#%E5%89%8D%E7%BD%AE-prerequisite)的第三项要求
+1. 如需启用此功能，首先需要完成[前置](https://github.com/EtherealAO/UmamusumeResponseAnalyzer/wiki/%E5%AE%89%E8%A3%85-Installation#%E5%89%8D%E7%BD%AE-prerequisite)的第二项要求
 2. 配置好HTTPS Proxy后启用，并正常启动DMM Game Player及umamusume，在HTTPS Proxy中找到Path类似`https://apidgp-gameplayer.games.dmm.com/v5/launch/cl`的请求
 3. 在```%localappdata%/UmamusumeResponseAnalyzer/```目录下创建名为`.token`的文件并用任意文本编辑器打开，填入如下内容：
 ```
